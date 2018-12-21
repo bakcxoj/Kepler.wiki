@@ -10,7 +10,7 @@ The raw data for one aspect of the object, and how it interacts with the world. 
 
 ### [[Actor]]
 
-A method by which entities are constructed and given Components.
+In Kepler, Actors are used to create new Entities and give them the proper Components. Actors also provide Entities with "tick" code which is run every frame, or every tick.
 
 ### [[System]]
 
