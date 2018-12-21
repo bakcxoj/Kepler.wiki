@@ -17,3 +17,5 @@ An entity is an object that exists within the game world. It can be a player, sw
 ### `RemoveComponent(componentType: String)`
 
 ### `GetComponent(componentType: String): Component`
+
+But what is a [[component]]?
