@@ -2,7 +2,7 @@
 
 ### [[Entity]]
 
-The entity is a general purpose object. Usually, it only consists of a unique id. They "tag every coarse gameobject as a separate item". Implementations typically use a plain integer for this.
+The entity is a general purpose object. Usually, it only consists of a unique id. They "tag every coarse game object as a separate item". Implementations typically use a plain integer for this.
 
 ### [[Component]]
 
@@ -10,7 +10,7 @@ The raw data for one aspect of the object, and how it interacts with the world. 
 
 ### [[Actor]]
 
-A method by which entities are contstructed and given Components.
+A method by which entities are constructed and given Components.
 
 ### [[System]]
 
