@@ -1,4 +1,5 @@
 * [[Home]]
+* [[License]]
 * [[Editor]]
   * [[LuaFlow]]
   * [[Materials]]
