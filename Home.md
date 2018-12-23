@@ -2,7 +2,7 @@ Welcome to the Kepler wiki!
 
 ### [[FAQ]]
 
-### [[ECS]]
+### [[Entity System|ECS]]
 
 ### [[C++ API|Cpp API]]
 
