@@ -11,4 +11,6 @@ Welcome to the Kepler wiki!
 
 ### [[C++ API|Cpp API]]
 
+### [[AngelScript API]]
+
 ### [[Lua API]]
