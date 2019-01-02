@@ -11,4 +11,5 @@
     * [[Actor]]
     * [[System]]
   * [[C++|Cpp API]]
+  * [[AngelScript|AngelScript API]]
   * [[Lua|Lua API]]
