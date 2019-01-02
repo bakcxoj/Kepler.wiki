@@ -17,3 +17,9 @@ Somewhat easy, somewhat powerful.
 
 ### [[Lua API]]
 Easy, but slow.
+
+|   | Usage | Coding | Power | Breaks Prefab |
+| --- | --- | --- | --- | --- |
+| C++ | Hard | Hard | Very Fast | Yes |
+| AngelScript | Easy | Hard | Fast | No |
+| Lua | Easy | Easy | Slow | No |
